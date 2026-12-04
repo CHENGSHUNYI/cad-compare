@@ -23,3 +23,7 @@
 ## 注意
 
 資料截至 2026-11-24。CADCraft 版本更新快速，ZWCAD 部分數據為廠商自述；風險程度為一般設計事務所情境下的判斷，非資料來源評等。
+
+## 其他網站
+
+- [建築師考試練習站（110–111 年）](https://chengshunyi.github.io/cad-compare/architect-exam/)
