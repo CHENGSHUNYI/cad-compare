@@ -1,0 +1,189 @@
+Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>建築師考試練習站｜110–111年</title>
+<style>
+  :root{--ink:#172238;--muted:#6c7a90;--line:#dce4ee;--paper:#fff;--wash:#f3f6fa;--blue:#2455db;--blue-dark:#183da7;--blue-soft:#edf2ff;--green:#087f78;--green-soft:#eaf7f4;--amber:#9a5a00;--red:#bc3b43;--shadow:0 15px 42px #1a315011}
+  *{box-sizing:border-box}body{margin:0;background:var(--wash);color:var(--ink);font:15px/1.55 "Segoe UI","Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif}
+  button,input,select,textarea{font:inherit}button{cursor:pointer}
+  .wrap{max-width:1180px;margin:auto;padding:30px 20px 60px}
+  header{display:flex;align-items:flex-start;justify-content:space-between;gap:20px;margin-bottom:24px}
+  .brand{font-size:12px;letter-spacing:.13em;color:var(--blue);font-weight:850}.brand span{display:inline-block;width:8px;height:8px;background:var(--green);border-radius:50%;margin-right:8px}
+  h1{font-size:clamp(28px,4.2vw,42px);line-height:1.15;letter-spacing:-.04em;margin:10px 0 8px}.intro{color:var(--muted);margin:0;max-width:650px}
+  .header-actions{display:flex;gap:8px;flex-wrap:wrap}.btn{border:1px solid var(--line);border-radius:10px;background:white;color:var(--ink);padding:10px 14px;font-weight:750}.btn:hover{border-color:#9fb1cc}.btn.primary{background:var(--blue);color:white;border-color:var(--blue)}.btn.primary:hover{background:var(--blue-dark)}.btn.small{padding:8px 10px;font-size:12px}
+  .hero{display:grid;grid-template-columns:1.4fr .6fr;gap:14px;margin:20px 0}
+  .banner,.progress-box{border-radius:16px;padding:20px 22px;background:#192942;color:#fff;box-shadow:var(--shadow)}
+  .banner{background:linear-gradient(115deg,#162742,#27457a);position:relative;overflow:hidden}.banner:after{content:"A";position:absolute;right:28px;top:-52px;font-size:220px;line-height:1;font-weight:900;color:#ffffff0c}
+  .banner .kicker{font-size:11px;letter-spacing:.12em;color:#a8c3ff;font-weight:800}.banner h2{font-size:21px;margin:7px 0}.banner p{color:#cad5e6;margin:0;font-size:13px;max-width:700px}
+  .stats{display:flex;gap:22px;margin-top:16px}.stat b{display:block;font-size:22px}.stat span{font-size:11px;color:#adbad0}
+  .progress-box{background:#fff;color:var(--ink);border:1px solid var(--line);display:flex;flex-direction:column;justify-content:center}.progress-top{display:flex;justify-content:space-between;align-items:baseline;gap:8px}.progress-top strong{font-size:15px}.progress-top span{font-size:13px;color:var(--muted)}.progress-track{height:8px;background:#e9edf4;border-radius:99px;overflow:hidden;margin:11px 0 6px}.progress-fill{height:100%;background:var(--green);width:0;transition:width .25s}.progress-box small{color:var(--muted);font-size:11px}
+  .toolbar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:13px;background:#fff;border:1px solid var(--line);border-radius:13px;margin-bottom:15px}
+  .toolbar label{font-size:12px;color:var(--muted);font-weight:700}.toolbar select,.toolbar input{border:1px solid var(--line);border-radius:9px;background:white;padding:9px 11px;color:var(--ink);min-height:40px}.toolbar input{min-width:220px;flex:1}.toolbar .count{margin-left:auto;color:var(--muted);font-size:12px}
+  .year-heading{display:flex;justify-content:space-between;align-items:baseline;margin:23px 2px 10px}.year-heading h2{font-size:20px;margin:0}.year-heading span{color:var(--muted);font-size:12px}
+  .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:17px;box-shadow:var(--shadow);display:flex;flex-direction:column;min-height:205px}
+  .card-top{display:flex;align-items:center;justify-content:space-between;gap:8px}.code{font-size:10px;letter-spacing:.08em;color:#8390a3;font-weight:800}.state{font-size:10px;font-weight:800;color:var(--green);background:var(--green-soft);padding:4px 7px;border-radius:99px}.state.new{color:#6e7a8f;background:#f0f3f7}
+  .card h3{font-size:17px;line-height:1.35;margin:11px 0 6px}.card .meta{color:var(--muted);font-size:12px;margin:0 0 14px}.card-bottom{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}.answer-links{display:flex;gap:7px;flex-wrap:wrap}.text-link{border:0;background:none;color:var(--blue);font-size:11px;font-weight:750;padding:4px 2px;text-decoration:none}.text-link:hover{text-decoration:underline}.empty{padding:36px;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:14px}
+  footer{margin-top:22px;color:var(--muted);font-size:11px}
+  dialog{width:min(940px,calc(100vw - 24px));max-height:calc(100vh - 28px);border:0;padding:0;border-radius:16px;box-shadow:0 24px 90px #0c172666;color:var(--ink)}dialog::backdrop{background:#111b2dbb}
+  .dialog-head{padding:17px 20px;background:#182943;color:#fff;display:flex;justify-content:space-between;align-items:flex-start;gap:12px}.dialog-head h2{font-size:18px;margin:0 0 4px}.dialog-head p{font-size:11px;color:#b8c6da;margin:0}.close{border:1px solid #52617a;background:#223753;color:#fff;border-radius:8px;padding:7px 10px}
+  .dialog-body{padding:17px 20px 20px;overflow:auto;max-height:calc(100vh - 110px)}.session-grid{display:grid;grid-template-columns:minmax(220px,.8fr) minmax(0,1.2fr);gap:16px}
+  .session-tools{display:grid;align-content:start;gap:12px}.panel{border:1px solid var(--line);border-radius:12px;padding:13px;background:#fff}.panel h3{font-size:13px;margin:0 0 9px}.panel p{font-size:11px;color:var(--muted);margin:7px 0 0}.panel label{display:block;font-size:11px;color:#53627a;font-weight:750;margin:8px 0 5px}.panel select,.panel input,.panel textarea{width:100%;border:1px solid #ced8e5;border-radius:8px;padding:9px;color:var(--ink);background:#fff}.panel textarea{min-height:110px;resize:vertical}.timer{font-size:27px;font-weight:850;font-variant-numeric:tabular-nums;letter-spacing:.04em}.timer.warn{color:var(--red)}.session-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.answer-grid-wrap{border:1px solid var(--line);border-radius:12px;padding:13px;min-height:260px}.answer-grid-wrap h3{margin:0 0 4px;font-size:13px}.answer-help{font-size:11px;color:var(--muted);margin:0 0 11px}.answer-grid{display:grid;grid-template-columns:repeat(5,minmax(82px,1fr));gap:7px}.qcell{border:1px solid #e3e8ef;border-radius:9px;padding:7px}.qcell strong{font-size:11px;display:block;margin-bottom:5px}.choices{display:flex;gap:3px}.choice{width:24px;height:24px;border:1px solid #d8e0ea;border-radius:50%;display:grid;place-items:center;font-size:10px;font-weight:800;color:#59677c;cursor:pointer}.choice input{position:absolute;opacity:0;pointer-events:none}.choice:has(input:checked){background:var(--blue);color:white;border-color:var(--blue)}.essay{width:100%;min-height:220px;border:1px solid #ced8e5;border-radius:9px;padding:10px;resize:vertical}.save-line{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:11px 0 0;font-size:11px;color:var(--muted)}
+  @media(max-width:880px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{grid-template-columns:1fr}}
+  @media(max-width:600px){.wrap{padding:22px 13px 42px}header{display:block}.header-actions{margin-top:15px}.cards{grid-template-columns:1fr}.card{min-height:0}.toolbar input{min-width:150px}.toolbar .count{margin-left:0;width:100%}.session-grid{grid-template-columns:1fr}.answer-grid{grid-template-columns:repeat(4,minmax(62px,1fr))}.stats{gap:15px}.banner,.progress-box{padding:17px}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header>
+    <div>
+      <div class="brand"><span></span>ARCHITECT EXAM PRACTICE</div>
+      <h1>建築師考試練習站</h1>
+      <p class="intro">110–111 年歷屆試題與官方答案集中整理。選一科開始計時、作答，完成後用考選部答案自行核對並記錄成績。</p>
+    </div>
+    <div class="header-actions"><button class="btn" id="resetAll">清除本機紀錄</button></div>
+  </header>
+
+  <section class="hero">
+    <div class="banner">
+      <div class="kicker">歷屆試題｜110–111</div>
+      <h2>用正式試題練習，逐科掌握進度。</h2>
+      <p>題目與答案由考選部官方 PDF 開啟；作答選項、計時與練習紀錄保存在這台裝置的瀏覽器中。</p>
+      <div class="stats"><div class="stat"><b>2</b><span>年度</span></div><div class="stat"><b>12</b><span>科試題</span></div><div class="stat"><b>6</b><span>考科／年度</span></div></div>
+    </div>
+    <div class="progress-box"><div class="progress-top"><strong>整體練習進度</strong><span id="progressText">0 / 12 科</span></div><div class="progress-track"><div class="progress-fill" id="progressFill"></div></div><small id="progressHint">完成任一科並記錄後，這裡會更新。</small></div>
+  </section>
+
+  <section class="toolbar" aria-label="篩選試題">
+    <label for="yearFilter">年度</label><select id="yearFilter"><option value="all">全部年度</option><option value="110">110 年</option><option value="111">111 年</option></select>
+    <label for="subjectFilter">科目</label><input id="subjectFilter" type="search" placeholder="搜尋科目名稱…">
+    <span class="count" id="resultCount">顯示 12 科</span>
+  </section>
+
+  <div id="examList"></div>
+  <footer>官方試題來源：<a href="https://wwwq.moex.gov.tw/exam/wFrmExamQandASearch.aspx?e=110180&amp;y=2021" target="_blank" rel="noreferrer">考選部 110 年查詢頁</a>、<a href="https://wwwq.moex.gov.tw/exam/wFrmExamQandASearch.aspx?e=111180&amp;y=2022" target="_blank" rel="noreferrer">考選部 111 年查詢頁</a>。需連網開啟官方 PDF；本網站不會上傳或傳送作答資料。</footer>
+</main>
+
+<dialog id="sessionDialog">
+  <div class="dialog-head"><div><h2 id="sessionTitle">練習科目</h2><p id="sessionSubtitle">官方試題另開新分頁；此頁可計時並記錄答案。</p></div><button class="close" id="closeDialog" type="button">關閉</button></div>
+  <div class="dialog-body">
+    <div class="session-grid">
+      <div class="session-tools">
+        <section class="panel"><h3>考試控制</h3><a class="btn primary small" id="questionPdf" href="#" target="_blank" rel="noreferrer">開啟官方試題 PDF</a><label for="duration">計時長度</label><select id="duration"><option value="60">60 分鐘</option><option value="90">90 分鐘</option><option value="120" selected>120 分鐘</option><option value="180">180 分鐘</option><option value="240">240 分鐘</option><option value="360">360 分鐘</option><option value="480">480 分鐘</option></select><div class="timer" id="timerDisplay">02:00:00</div><div class="session-actions"><button class="btn small primary" id="startTimer" type="button">開始計時</button><button class="btn small" id="pauseTimer" type="button">暫停</button></div><p>時間可按考科自行調整；倒數結束會提示，紀錄仍可保存。</p></section>
+        <section class="panel"><h3>交卷紀錄</h3><label for="score">自評成績（選填）</label><input id="score" type="text" placeholder="例如 72 / 100"><label for="notes">檢討備註</label><textarea id="notes" placeholder="記下錯題、法規版本或待複習的觀念"></textarea><div class="session-actions"><button class="btn small primary" id="finishSession" type="button">交卷並儲存紀錄</button><a class="btn small" id="answerPdf" href="#" target="_blank" rel="noreferrer">開啟官方答案</a><a class="btn small" id="correctedPdf" href="#" target="_blank" rel="noreferrer" hidden>更正答案</a></div></section>
+      </div>
+      <section class="answer-grid-wrap"><h3>作答區</h3><p class="answer-help" id="answerHelp">輸入試卷題數後建立選答格；答案只存於目前瀏覽器。</p><div id="answerArea"><div style="display:flex;gap:8px;align-items:center;max-width:250px"><label for="questionCount" style="font-size:11px;color:#53627a;font-weight:750;white-space:nowrap">題數</label><input id="questionCount" type="number" min="1" max="120" placeholder="輸入 1–120" style="width:130px;border:1px solid #ced8e5;border-radius:8px;padding:9px"></div><div class="session-actions"><button class="btn small" id="buildSheet" type="button">建立答題卡</button></div></div><div id="answerGrid" class="answer-grid" hidden></div><textarea class="essay" id="essayNotes" placeholder="申論／設計題可在此記錄構想與作答摘要。" hidden></textarea><div class="save-line"><span id="answeredCount">尚未建立答題卡</span><span id="autosave">作答狀態會在交卷時儲存</span></div></section>
+    </div>
+  </div>
+</dialog>
+
+<script>
+(() => {
+  'use strict';
+  const subjects=[
+    ['0101','營建法規與實務'],['0102','建築結構'],['0103','建築構造與施工'],['0104','建築環境控制'],['0105','敷地計畫與都市設計'],['0106','建築計畫與設計']
+  ];
+  const dataset=[];
+  for(const year of ['110','111']) for(const [code,name] of subjects){
+    const key=`${year}-${code}`;
+    const base=`https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=801&code=${year}180&q=1&s=${code}&t=`;
+    const item={key,year,code,name,question:base+'Q',answers:[],corrected:null,objective:!['0105','0106'].includes(code)};
+    if(year==='110'){
+      if(['0101','0102','0103','0104'].includes(code)) item.answers=[base+'S'];
+      if(['0103','0104'].includes(code)) item.corrected=base+'M';
+    } else if(item.objective){ item.answers=[base+'S']; item.corrected=base+'M'; }
+    dataset.push(item);
+  }
+  const storeKey='architect-practice-records-110-111-v1';
+  let records={};
+  try{records=JSON.parse(localStorage.getItem(storeKey)||'{}')||{}}catch{records={}}
+  const $=id=>document.getElementById(id);
+  let active=null, timerEnd=0, timerTick=null, remaining=7200, timerStarted=false, sheetCount=0;
+  const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  function save(){localStorage.setItem(storeKey,JSON.stringify(records));}
+  function card(item){
+    const record=records[item.key]||{};
+    const state=record.completed?'<span class="state">已完成</span>':'<span class="state new">未練習</span>';
+    let answerLinks='';
+    if(item.answers.length) answerLinks+=`<a class="text-link" href="${item.answers[0]}" target="_blank" rel="noreferrer">標準答案</a>`;
+    if(item.corrected) answerLinks+=`<a class="text-link" href="${item.corrected}" target="_blank" rel="noreferrer">更正答案</a>`;
+    if(!answerLinks)answerLinks='<span class="text-link" style="color:#9aa5b5">無官方答案連結</span>';
+    const last=record.score?`最近自評 ${esc(record.score)}`:record.completed?'已交卷':'官方試題 PDF';
+    return `<article class="card" data-year="${item.year}" data-name="${item.name}"><div class="card-top"><span class="code">${item.year} 年｜${item.code}</span>${state}</div><h3>${item.name}</h3><p class="meta">${item.objective?'選擇題練習｜可自行設定題數':'申論／設計練習｜提供計時與作答筆記'}</p><div class="card-bottom"><button class="btn small primary launch" data-key="${item.key}" type="button">開始練習</button><span class="meta" style="margin:0">${last}</span><div class="answer-links">${answerLinks}</div></div></article>`;
+  }
+  function render(){
+    const year=$('yearFilter').value, q=$('subjectFilter').value.trim().toLowerCase();
+    const filtered=dataset.filter(x=>(year==='all'||x.year===year)&&(!q||x.name.toLowerCase().includes(q)||x.code.includes(q)));
+    $('resultCount').textContent=`顯示 ${filtered.length} 科`;
+    $('examList').innerHTML=['110','111'].filter(y=>filtered.some(x=>x.year===y)).map(y=>`<section class="year-section"><div class="year-heading"><h2>民國 ${y} 年建築師考試</h2><span>${filtered.filter(x=>x.year===y).length} 科試題</span></div><div class="cards">${filtered.filter(x=>x.year===y).map(card).join('')}</div></section>`).join('')||'<div class="empty">找不到符合的考科，請修改年度或搜尋條件。</div>';
+    document.querySelectorAll('.launch').forEach(btn=>btn.addEventListener('click',()=>openSession(btn.dataset.key)));
+    const done=dataset.filter(x=>records[x.key]?.completed).length;
+    $('progressText').textContent=`${done} / ${dataset.length} 科`;
+    $('progressFill').style.width=`${done/dataset.length*100}%`;
+    $('progressHint').textContent=done?`已完成 ${done} 科；${dataset.length-done} 科待練習。`:'完成任一科並記錄後，這裡會更新。';
+  }
+  function openSession(key){
+    active=dataset.find(x=>x.key===key); if(!active)return;
+    const record=records[key]||{};
+    $('sessionTitle').textContent=`${active.year} 年｜${active.name}`;
+    $('sessionSubtitle').textContent=active.objective?'先開啟官方試題 PDF，再回此頁作答；完成後可開答案自行核對。':'先開啟官方試題 PDF；在作答區記錄設計構想或申論摘要。';
+    $('questionPdf').href=active.question;
+    $('answerPdf').hidden=!active.answers.length;
+    $('answerPdf').href=active.answers[0]||'#';
+    $('correctedPdf').hidden=!active.corrected;
+    $('correctedPdf').href=active.corrected||'#';
+    $('score').value=record.score||'';$('notes').value=record.notes||'';$('essayNotes').value=record.essay||'';
+    $('answerArea').hidden=!active.objective;$('answerGrid').hidden=true;$('essayNotes').hidden=active.objective;
+    $('answeredCount').textContent=active.objective?'輸入題數後建立答題卡':'申論筆記會隨交卷紀錄儲存';
+    $('autosave').textContent=record.completed?`上次練習：${record.date||'已完成'}`:'交卷後保存本機紀錄';
+    $('timerDisplay').textContent='02:00:00';$('timerDisplay').classList.remove('warn');
+    $('duration').value='120';remaining=7200;timerStarted=false;clearInterval(timerTick);timerTick=null;timerEnd=0;
+    $('questionCount').value='';$('answerGrid').innerHTML='';sheetCount=0;
+    if(record.answers&&record.count){$('questionCount').value=record.count;buildSheet(false);record.answers.forEach((a,i)=>{if(a){const radio=document.querySelector(`input[name="q${i+1}"][value="${a}"]`);if(radio)radio.checked=true;}});updateAnswered();}
+    $('sessionDialog').showModal();
+  }
+  function buildSheet(reset=true){
+    const count=Math.max(0,Math.min(120,Number($('questionCount').value)||0));
+    if(!count){$('answerHelp').textContent='請輸入 1 至 120 題。';return;}
+    if(reset)$('answerGrid').innerHTML='';
+    $('answerGrid').innerHTML=Array.from({length:count},(_,i)=>`<div class="qcell"><strong>第 ${i+1} 題</strong><div class="choices">${['A','B','C','D'].map(letter=>`<label class="choice">${letter}<input type="radio" name="q${i+1}" value="${letter}" aria-label="第 ${i+1} 題 ${letter}"></label>`).join('')}</div></div>`).join('');
+    $('answerGrid').hidden=false;$('answerHelp').textContent='點選作答；完成後可開官方答案自行核對。';sheetCount=count;
+    $('answerGrid').querySelectorAll('input').forEach(input=>input.addEventListener('change',updateAnswered));updateAnswered();
+  }
+  function updateAnswered(){
+    const answered=$('answerGrid').querySelectorAll('input:checked').length;
+    $('answeredCount').textContent=`已作答 ${answered} / ${sheetCount} 題`;
+  }
+  function drawTimer(){
+    const sec=Math.max(0,Math.ceil((timerEnd-Date.now())/1000));remaining=sec;
+    const h=String(Math.floor(sec/3600)).padStart(2,'0'),m=String(Math.floor(sec%3600/60)).padStart(2,'0'),s=String(sec%60).padStart(2,'0');
+    $('timerDisplay').textContent=`${h}:${m}:${s}`;$('timerDisplay').classList.toggle('warn',sec<300);
+    if(sec===0){clearInterval(timerTick);timerTick=null;timerEnd=0;$('autosave').textContent='時間到，請核對後交卷保存紀錄。';}
+  }
+  function startTimer(){
+    clearInterval(timerTick);const mins=Number($('duration').value)||120;
+    if(!timerStarted||remaining<=0){remaining=mins*60;timerStarted=true;}timerEnd=Date.now()+remaining*1000;drawTimer();timerTick=setInterval(drawTimer,1000);
+  }
+  function pauseTimer(){if(timerEnd){remaining=Math.max(0,Math.ceil((timerEnd-Date.now())/1000));timerEnd=0;clearInterval(timerTick);timerTick=null;drawPaused();}}
+  function drawPaused(){const h=String(Math.floor(remaining/3600)).padStart(2,'0'),m=String(Math.floor(remaining%3600/60)).padStart(2,'0'),s=String(remaining%60).padStart(2,'0');$('timerDisplay').textContent=`${h}:${m}:${s}`;}
+  function finish(){
+    if(!active)return;
+    const answers=Array.from({length:sheetCount},(_,i)=>document.querySelector(`input[name="q${i+1}"]:checked`)?.value||'');
+    records[active.key]={completed:true,score:$('score').value.trim(),notes:$('notes').value.trim(),essay:$('essayNotes').value.trim(),answers,count:sheetCount,date:new Date().toLocaleDateString('zh-TW'),duration:Math.max(0,Math.round((Number($('duration').value)*60-remaining)/60))};
+    save();clearInterval(timerTick);timerTick=null;timerEnd=0;render();$('autosave').textContent='練習紀錄已保存在這台裝置。';
+  }
+  $('yearFilter').addEventListener('change',render);$('subjectFilter').addEventListener('input',render);
+  $('buildSheet').addEventListener('click',()=>buildSheet());$('startTimer').addEventListener('click',startTimer);$('pauseTimer').addEventListener('click',pauseTimer);$('finishSession').addEventListener('click',finish);
+  $('closeDialog').addEventListener('click',()=>{$('sessionDialog').close();clearInterval(timerTick);timerTick=null;timerEnd=0;});
+  $('sessionDialog').addEventListener('click',e=>{if(e.target===$('sessionDialog')){$('sessionDialog').close();clearInterval(timerTick);timerTick=null;timerEnd=0;}});
+  $('resetAll').addEventListener('click',()=>{if(confirm('要清除這台裝置儲存的所有練習紀錄嗎？')){records={};save();render();}});
+  render();
+})();
+</script>
+</body>
+</html>
+
